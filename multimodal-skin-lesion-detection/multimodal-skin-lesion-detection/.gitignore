@@ -1,0 +1,40 @@
+# Data
+data/
+*.csv
+
+# Model checkpoints
+results/checkpoints/*.pth
+results/logs/
+results/evaluation/
+results/experiments/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorBoard
+runs/
